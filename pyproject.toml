@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tr-geo-seo-audit"
+version = "1.0.0"
+description = "Zero-dependency Python CLI for Turkish and multilingual SEO, GEO, and AEO technical audits (robots.txt, sitemap.xml, llms.txt, metadata, H1, canonical, hreflang, and JSON-LD)."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+  { name = "ALTAI Digital" },
+]
+keywords = ["seo", "geo", "aeo", "llms-txt", "json-ld", "hreflang", "robots-txt", "sitemap", "audit"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Internet :: WWW/HTTP",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://altai.digital/seo-geo-aeo-testi"
+Repository = "https://github.com/Altai-Digital/tr-geo-seo-audit"
+Report = "https://altai.digital/raporlar/istanbul-isletmeleri-dijital-olgunluk-2026"
+
+[project.scripts]
+tr-geo-seo-audit = "tr_geo_seo_audit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tr_geo_seo_audit*"]
